@@ -1,0 +1,4 @@
+# Every folder under apps/ and packages/ is its own workspace package.
+packages:
+  - "apps/*"
+  - "packages/*"

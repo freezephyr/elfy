@@ -1,0 +1,22 @@
+{
+  "name": "elfy",
+  "private": true,
+  "description": "A marketplace where customers buy raw materials and elves make the gift. A learning project for merchant wallets, fiat vs stablecoin payments and agent orchestration.",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.0",
+    "@types/node": "^24.0.0",
+    "turbo": "^2.11.0",
+    "typescript": "^7.0.0",
+    "vitest": "^5.1.0"
+  }
+}
